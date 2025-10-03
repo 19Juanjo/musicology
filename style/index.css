@@ -1,0 +1,349 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Oswald', sans-serif;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+    color: #333333;
+}
+
+header {
+    background-color: #333333;
+    padding: 12px 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.inicio1 {
+    height: 90vh;
+    background: url('../assets/imagenes/background.png') no-repeat center center/cover;
+    display: flex;
+    align-items: flex-start;
+    padding: 300px 100px;
+}
+
+.text1 {
+    max-width: 500px;
+}
+
+.text1 h1 {
+    font-size: 100px;
+    color: #f9f9f9;
+}
+
+.text1 p {
+    font-size: 22px;
+    margin-bottom: 30px;
+    color: #f9f9f9;
+}
+
+.boton {
+    display: inline-block;
+    padding: 15px 25px;
+    background: #ff5a0b;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.inicio2 {
+    text-align: center;
+    background: #ff5a0b;
+    padding: 60px 20px;
+
+}
+
+.inicio2 h2 {
+    font-size: 50px;
+    margin-bottom: 20px;
+    color: #f9f9f9;
+}
+
+.inicio2 p {
+    max-width: 600px;
+    margin: 20px auto 40px;
+    color: #f9f9f9;
+}
+
+.tarjetas {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.tarjeta {
+    background: #1e1e1e;
+    width: 250px;
+    border-radius: 8px;
+}
+
+.tarjeta h3 {
+    color: #f9f9f9;
+    font-size: 22px;
+}
+
+.tarjeta p {
+    font-size: 16px;
+}
+
+.tarjeta img {
+    width: 100%;
+    margin-bottom: 13px;
+}
+
+
+.inicio3 {
+    text-align: center;
+    background: #333333;
+    padding: 60px 20px;
+}
+
+.inicio3 h2 {
+    font-size: 40px;
+    color: #f9f9f9;
+    margin-bottom: 20px;
+}
+
+.inicio3 p {
+    max-width: 600px;
+    color: #f9f9f9;
+    margin: 0 auto 40px;
+}
+
+.tarjetas_pri {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.pri {
+    background: #ff5a0b;
+    color: #fff;
+    padding: 30px;
+    width: 250px;
+    border-radius: 8px;
+}
+
+.pri h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.pri p {
+    margin-top: 10px;
+    font-size: 12px;
+}
+
+.pri img {
+    width: 60%;
+}
+
+.valor {
+    padding: 15px 60px;
+    background: #242424;
+    color: #fff;
+}
+
+footer {
+    background: #ff5a0b;
+    color: #f9f9f9;
+    text-align: center;
+    padding: 25px;
+    font-size: 20px;
+}
+
+@media (max-width: 1279px) {
+    header {
+        padding: 12px 60px;
+    }
+
+    .text1 h1 {
+        font-size: 50px;
+    }
+
+    .text1 p {
+        font-size: 18px;
+    }
+
+    .boton {
+        padding: 15px 20px;
+    }
+
+    .inicio2 h2 {
+        font-size: 32px;
+    }
+
+    .inicio2 p {
+        font-size: 18px;
+    }
+
+    .tarjetas {
+        font-size: 5px;
+    }
+
+    .inicio3 h2 {
+        font-size: 30px;
+    }
+
+    .inicio3 p {
+        font-size: 16px;
+    }
+
+    .tarjetas_pri {
+        font-size: 5px;
+    }
+}
+
+@media (max-width: 920px) {
+    .tarjetas_pri {
+        gap: 35px;
+    }
+
+    .pri {
+        padding: 20px;
+        width: 220px;
+    }
+
+    .pri img {
+        width: 45%;
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        padding: 8px 25px;
+    }
+
+    .inicio1 {
+        height: 45vh;
+        padding: 150px 70px;
+    }
+
+    .inicio1 h1 {
+        font-size: 22px;
+    }
+
+    .inicio1 p {
+        font-size: 10px;
+        max-width: 220px;
+        margin-bottom: 8px;
+    }
+
+    .boton {
+        padding: 5px 8px;
+        font-size: 10px;
+    }
+
+    .inicio2 h2 {
+        font-size: 26px;
+    }
+
+    .inicio2 p {
+        font-size: 14px;
+    }
+
+    .tarjetas {
+        gap: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .tarjeta {
+        width: 200px;
+    }
+
+    .tarjeta h3 {
+        font-size: 20px;
+    }
+
+    .tarjeta p {
+        font-size: 12px;
+    }
+
+    .inicio3 h2 {
+        font-size: 26px;
+    }
+
+    .inicio3 p {
+        font-size: 14px;
+    }
+
+    .tarjetas_pri {
+        gap: 25px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .pri {
+        padding: 15px;
+        width: 200px;
+    }
+
+    .pri img {
+        width: 35%;
+    }
+
+    .pri h3 {
+        font-size: 20px;
+    }
+
+    .pri p {
+        font-size: 12px;
+    }
+
+    footer p {
+        font-size: 12px;
+    }
+}
+
+@media (max-width:480px){
+    header{
+        padding: 5px 10px;
+    }
+    .inicio1{
+        height: 40vh;
+        padding: 110px 50px;
+    }
+
+    .inicio2 h2{
+        font-size: 18px;
+    }
+    .inicio2 p{
+        font-size: 12px;
+    }
+    .tarjeta{
+        width: 180px;
+    }
+    .tarjeta h3{
+        font-size: 18px;
+    }
+    .tarjeta p{
+        font-size: 10px;
+    }
+    .inicio3 h2{
+        font-size: 18px;
+    }
+    .inicio3 p{
+        font-size: 12px;
+    }
+    .pri{
+        padding: 12px;
+        width: 180px;
+    }
+    .valor{
+        padding: 12px 50px;
+    }
+}
